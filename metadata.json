@@ -1,0 +1,6 @@
+{
+  "name": "RantaiSegar AI",
+  "description": "Platform manajemen distribusi buah dan sayuran berbasis AI untuk optimasi rute, analisis kematangan, dan prediksi masa kesegaran produk nanas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
